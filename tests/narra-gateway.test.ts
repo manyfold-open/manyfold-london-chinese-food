@@ -141,7 +141,7 @@ function makeEnv(db: D1Database, extra: Partial<Env> = {}): Env {
     BASE_PATH: '/london-chinese-food',
     NARRA_GATEWAY_ENABLED: 'off',
     NARRA_SYNC: 'off',
-    NARRA_AGENT_ID: 'agt_agq657lc2b6qhffpaymugpmzsy',
+    NARRA_AGENT_ID: 'agt_agrcyitduz3azbjlvs2oqvi7iu',
     NARRA_MATRIX_ID: LCF_MATRIX_ID,
     ...extra,
   };
