@@ -97,7 +97,7 @@
     "NARRA_PIPELINE": "v2",
     "NARRA_PIPELINE_ROOMS": "!ttLCzSZsdFiPSEPDyO:matrix.netmind.chat,!IftiIDGVmOgoqhisoa:matrix.netmind.chat",
     "NARRA_PUSH_URL": "https://manyfold-london-chinese-food.netmind-ai.workers.dev",
-    "NARRA_AGENT_ID": "agt_agq657lc2b6qhffpaymugpmzsy",
+    "NARRA_AGENT_ID": "agt_agrcyitduz3azbjlvs2oqvi7iu",
     "NARRA_MATRIX_ID": "@agent-b2b526f3:matrix.netmind.chat"
   },
   // Secrets, set with `npx wrangler secret put <NAME>`:
